@@ -1,2 +1,4 @@
 *
 !.gitignore
+!bagisto/
+!bagisto/**
